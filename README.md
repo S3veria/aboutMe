@@ -32,4 +32,4 @@ Senior Software Engineer & Founder building AI-powered consumer products and res
 ### Connect
 
 * **Startup:** [meetforme.studio](https://meetforme.studio/)
-* **LinkedIn:** [linkedin.com/in/santiagoreyesmoran](https://www.linkedin.com/) *(update handle if needed)*
+* **LinkedIn:** [linkedin.com/in/santiagoreyesmoran](https://www.linkedin.com/in/santiagoreyesmo/)
